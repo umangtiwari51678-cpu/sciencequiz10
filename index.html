@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1>Quiz Form</h1>
+      <p class="muted">Answer all questions and submit to see your score.</p>
+    </header>
+
+    <section class="card">
+      <form id="quizForm" class="quiz">
+        <div class="quiz__meta">
+          <label>
+            Name
+            <input type="text" id="name" placeholder="Enter your name" autocomplete="off" />
+          </label>
+
+          <label>
+            Class/Section
+            <input type="text" id="className" placeholder="e.g., 10-A" autocomplete="off" />
+          </label>
+        </div>
+
+        <div id="questions" class="questions" aria-live="polite"></div>
+
+        <div class="actions">
+          <button type="button" id="prevBtn" class="btn btn--secondary" disabled>Previous</button>
+          <button type="button" id="nextBtn" class="btn btn--secondary">Next</button>
+          <button type="submit" id="submitBtn" class="btn btn--primary">Submit</button>
+        </div>
+
+        <div id="result" class="result" hidden></div>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <span>Built with HTML • CSS • JavaScript</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
